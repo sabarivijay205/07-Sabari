@@ -165,7 +165,7 @@
   .timeline.in::before { transform: scaleY(1); }
   .job { position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 26px; box-shadow: var(--shadow); }
   .job::before { content: ""; position: absolute; left: -34px; top: 28px; width: 21px; height: 21px; border-radius: 50%; background: var(--c); border: 4px solid var(--bg); box-shadow: 0 0 0 2px var(--c); }
-  .job:nth-child(1) { --c: var(--blue); } .job:nth-child(2) { --c: var(--green); }
+  .job:nth-child(1) { --c: var(--yellow); } .job:nth-child(2) { --c: var(--blue); } .job:nth-child(3) { --c: var(--green); }
   .job-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; }
   .job h3 { font-family: var(--head); font-size: 19px; }
   .job h3 em { font-style: normal; color: var(--t-blue); }
@@ -333,8 +333,8 @@
         <div class="card"><h3>Backend</h3><div class="chips"><span class="chip">ASP.NET Core</span><span class="chip">.NET Core</span><span class="chip">ASP.NET Core Web API</span><span class="chip">REST APIs</span><span class="chip">SignalR</span><span class="chip">Entity Framework Core</span><span class="chip">ASP.NET MVC</span><span class="chip">LINQ</span></div></div>
         <div class="card"><h3>Frontend</h3><div class="chips"><span class="chip">Angular</span><span class="chip">RxJS</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Bootstrap</span></div></div>
         <div class="card"><h3>Databases</h3><div class="chips"><span class="chip">PostgreSQL</span><span class="chip">Relational schema design</span><span class="chip">Joins</span><span class="chip">Indexing</span><span class="chip">Transactions</span></div></div>
-        <div class="card"><h3>Engineering</h3><div class="chips"><span class="chip">Object-Oriented Programming</span><span class="chip">Clean Architecture</span><span class="chip">Concurrency &amp; multithreading</span><span class="chip">Data structures &amp; algorithms</span><span class="chip">System design fundamentals</span></div></div>
-        <div class="card"><h3>Security &amp; Tools</h3><div class="chips"><span class="chip">JWT</span><span class="chip">OAuth2</span><span class="chip">RBAC</span><span class="chip">Git</span><span class="chip">Docker</span><span class="chip">Jira</span><span class="chip">Postman</span><span class="chip">Swagger / OpenAPI</span><span class="chip">CI/CD</span></div></div>
+        <div class="card"><h3>Engineering</h3><div class="chips"><span class="chip">Object-Oriented Programming</span><span class="chip">Concurrency &amp; multithreading</span><span class="chip">Data structures &amp; algorithms</span><span class="chip">System design fundamentals</span></div></div>
+        <div class="card"><h3>Security &amp; Tools</h3><div class="chips"><span class="chip">JWT</span><span class="chip">RBAC</span><span class="chip">Git</span><span class="chip">Jira</span><span class="chip">Postman</span><span class="chip">Swagger / OpenAPI</span></div></div>
       </div>
     </div>
   </section>
@@ -347,6 +347,12 @@
         <h2>Where I've <span class="u">worked.</span></h2>
       </div>
       <div class="timeline reveal" id="timeline">
+        <article class="job">
+          <div class="job-head"><h3>Career Break · <em>Skill Development</em></h3><span class="when">Aug 2026 – Present</span></div>
+          <ul>
+            <li>Strengthening data structures, algorithms and system design while learning Java core concepts.</li>
+          </ul>
+        </article>
         <article class="job">
           <div class="job-head"><h3>Associate Software Developer · <em>Xenovex Technologies</em></h3><span class="when">May 2025 – Aug 2026</span></div>
           <ul>
